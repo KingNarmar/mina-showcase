@@ -1,44 +1,52 @@
 # M.I.N.A System
 
-**Materials Inventory Navigation Assistant.** A multi-company app that replaces paper, spreadsheets and chat messages for tool custody and inventory in warehouses and workshops.
+**Materials Inventory Navigation Assistant**
+
+A multi-company warehouse inventory and tool custody management product designed around real operational workflows.
+
+[Product page](https://kingnarmar.com/mina-system) · [Developer portfolio](https://github.com/KingNarmar)
 
 ![M.I.N.A System on mobile, tablet and desktop](https://kingnarmar.com/assets/mina-system-product-artwork.png)
 
-## The problem
+## Business challenge
 
-In a busy warehouse, tools are issued and returned all day. Records live in notebooks, Excel files and WhatsApp messages. When a tool goes missing or comes back damaged, nobody can say who had it, when, or in what condition.
+Warehouse teams issue and receive tools throughout the day. When records are spread across paper, spreadsheets and messages, identifying who is responsible for an item, what remains outstanding and when a movement occurred becomes difficult.
 
-## The solution
+M.I.N.A is designed to centralize that information and improve accountability.
 
-M.I.N.A keeps one record for every worker, tool and movement:
+## Product capabilities
 
-- Workers, departments and tools in one place
-- Issue and return transactions with open custody balances
-- Approvals, photos, documents and signatures tied to each transaction
-- Search of the full history and management reports
-- Multi-company workspaces with roles and permissions
-- Works on Android, Windows and desktop, tablet and mobile layouts
+| Workflow | Capabilities |
+| --- | --- |
+| Master data | Workers, departments and tools |
+| Custody | Issue and return transactions, open custody balances |
+| Traceability | Transaction history, approvals, photos, documents and signatures |
+| Management | Search, reports and operational visibility |
+| Organization | Multi-company workspaces, roles and permissions |
+| Experience | Responsive desktop, tablet and mobile layouts |
 
-## Where it came from
+## From operational problem to product
 
-M.I.N.A started as an offline app to count tools for my own team ([Tools Tracking](https://github.com/KingNarmar/tools_tracking)) and grew into a multi-company platform.
+M.I.N.A grew out of [Tools Tracking](https://github.com/KingNarmar/tools_tracking), an offline Flutter application built to address tool custody needs. The newer product expands the concept into an online multi-company system.
 
-## Engineering
+This evolution demonstrates how direct warehouse experience can inform requirements, business rules, interface design and product architecture.
 
-- **Feature-based structure** with Cubit state management.
-- **Database security.** Supabase auth with row level security policies, plus a written security and RLS verification matrix covering tables, functions, storage and roles.
-- **Secrets handling.** No keys in the repository. Configuration is passed at build time, and a repository secret-check script is included.
-- **Tests** for validators, repositories and transaction logic.
+## Engineering approach
 
-## Tech
+- Flutter and Dart with feature-based organization and Cubit state management.
+- Supabase authentication, PostgreSQL and storage.
+- Row Level Security and a documented verification matrix for roles, tables, functions and storage.
+- Automated tests for validation, repositories and transaction logic.
+- Build-time configuration and repository secret-check practices.
 
-Flutter, Dart, Supabase (PostgreSQL, row level security, auth, storage).
+These are project engineering practices, not claims of independent security certification.
 
-## Get it
+## Availability and source code
 
-- Google Play and Microsoft Store: see the [product page](https://kingnarmar.com/mina-system)
-- iOS: coming soon
+Visit the [official product page](https://kingnarmar.com/mina-system) for current platform availability and store links.
 
-The source code is private. This repository is a showcase only.
+M.I.N.A is a proprietary product. This repository is a portfolio showcase, not the application source code.
 
-Built by [Mina Bushra (KingNarmar)](https://github.com/KingNarmar), warehouse manager who builds software across industries. | [kingnarmar.com](https://kingnarmar.com)
+---
+
+Built by [Mina Bushra (KingNarmar)](https://github.com/KingNarmar) · [kingnarmar.com](https://kingnarmar.com)
