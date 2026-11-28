@@ -41,4 +41,4 @@ Flutter, Dart, Supabase (PostgreSQL, row level security, auth, storage).
 
 The source code is private. This repository is a showcase only.
 
-Built by [Mina Bushra (KingNarmar)](https://github.com/KingNarmar) | [kingnarmar.com](https://kingnarmar.com)
+Built by [Mina Bushra (KingNarmar)](https://github.com/KingNarmar), warehouse manager who builds software across industries. | [kingnarmar.com](https://kingnarmar.com)
