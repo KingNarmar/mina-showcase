@@ -21,11 +21,18 @@ M.I.N.A keeps one record for every worker, tool and movement:
 
 ## Where it came from
 
-I manage a warehouse. M.I.N.A started as an offline app to count tools for my own team ([Tools Tracking](https://github.com/KingNarmar/tools_tracking)) and grew into a multi-company platform.
+M.I.N.A started as an offline app to count tools for my own team ([Tools Tracking](https://github.com/KingNarmar/tools_tracking)) and grew into a multi-company platform.
+
+## Engineering
+
+- **Feature-based structure** with Cubit state management.
+- **Database security.** Supabase auth with row level security policies, plus a written security and RLS verification matrix covering tables, functions, storage and roles.
+- **Secrets handling.** No keys in the repository. Configuration is passed at build time, and a repository secret-check script is included.
+- **Tests** for validators, repositories and transaction logic.
 
 ## Tech
 
-Flutter, Dart, Supabase (PostgreSQL, row level security, auth, storage), Clean Architecture.
+Flutter, Dart, Supabase (PostgreSQL, row level security, auth, storage).
 
 ## Get it
 
